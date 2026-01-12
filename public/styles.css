@@ -55,7 +55,6 @@ footer p {
   white-space: pre-wrap;
   word-wrap: break-word;
 }
-
 .note button {
   position: relative;
   float: right;
@@ -103,25 +102,8 @@ form.create-note button {
 }
 
 @media screen and (max-width: 600px) {
-  body {
-    background-color: red !important;
-  }
-  header {
-    margin-bottom: 10rem !important;
-  }
   form.create-note {
-    width: 100% !important;
-    margin: 20rem 0 !important;
-  }
-  
+    width: 100%;
+    margin: 2rem 0;
+  } 
 }
-
- 
-/* @media screen and (min-width: 769px) {
-  body {
-    background: lightblue;
-  }
-  .container {
-    flex-direction: column;
-  }
-} */
